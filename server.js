@@ -13,8 +13,8 @@ app.get('/', (req, res) => {
 </head>
 <body>
     <main>
-        <h1>Version 2 : application mise à jour sur le Cloud</h1>
-        <p>Nom : Étudiant</p>
+        <h1>Bienvenue sur mon site Node.js hébergé sur le Cloud</h1>
+        <p>Nom : Yassine Selmi</p>
         <p>Déploiement réalisé avec GitHub et Render.</p>
     </main>
 </body>
